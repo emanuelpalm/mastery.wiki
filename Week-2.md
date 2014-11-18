@@ -1,1 +1,3 @@
-TODO
+Most of this week was spent by both of us on the other project course we are studying in parallel. We were, however, able to make some progress in organising assets and developing the source code for the application client.
+
+We are yet to decide what hosting solution to use for the application. We have been considering Amazon AWS and Google Cloud Services. One approach could be to package our application in docker containers and then defer the decision of hosting service until we feel we have an application to deploy.
