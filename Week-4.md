@@ -1,0 +1,3 @@
+The major part of the week was spent on Facebook login integration, MySQL communication, and continued work on the client.
+
+Also, time was spent on creating a Makfile command for building a Docker container for the client built on nginx. We created a Google Cloud Services account and read about Compute Engine, Container Engine, Kubernetes, and CoreOS. More time will be spent on application deployment to GCS, or to somewhere else, later on.
