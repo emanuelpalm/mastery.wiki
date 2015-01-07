@@ -1,0 +1,1 @@
+Most of the week was spent refining the client. Work was also spent on trying to figure out all the details regarding communication between the client and account service.
